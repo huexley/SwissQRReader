@@ -123,3 +123,11 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 <p align="center">
   Made with ❤️ in Switzerland 🇨🇭
 </p>
+
+## Installer
+Download `SwissQRReader-<version>-arm64.pkg` from the [Releases](../../releases) page (installs `/Applications/SwissQRReader.app`;
+**not signed**: right-click → Open if macOS blocks it). macOS 13+, Apple Silicon. Or open `SwissQRReader.xcodeproj` in Xcode.
+
+## Notes
+- The payment part of a Swiss QR-bill is always on the **last** page: the last page of a PDF is scanned first, then the first three pages.
+- The screen capture used for the QR detection is read into memory and deleted immediately (it can contain IBAN and address data).
